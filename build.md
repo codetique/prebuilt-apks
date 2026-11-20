@@ -10,5 +10,5 @@ Patches: MorpheApp/morphe-patches/patches-2.3.0.mpp
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.3.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.2.0-all.jar  
-Patches: SysAdminDoc/hushfeed/patches-0.82.0.mpp  
-[Changelog](https://github.com/SysAdminDoc/hushfeed/releases/tag/v0.82.0)  
+Patches: SysAdminDoc/hushfeed/patches-0.83.0.mpp  
+[Changelog](https://github.com/SysAdminDoc/hushfeed/releases/tag/v0.83.0)  
